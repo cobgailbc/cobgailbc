@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Abigail 👋
 
-<!--
-**cobgailbc/cobgailbc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**HR administration, business operations and accounting support** based in Ghana.
 
-Here are some ideas to get you started:
+I run **Cobgail Business Consult**, supporting businesses with organised people processes, smooth day-to-day operations, and clear financial records.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- 🗂️ HR administration — records, onboarding, attendance and leave tracking
+- ⚙️ Business operations — coordination, process improvement and follow-through
+- 📊 Accounting support — Intuit QuickBooks (Level 1 trained), invoicing and reconciliations
+- 🤝 Client advisory and remote collaboration
+
+## Currently
+- 🌍 Open to remote HR, operations and coordinator roles
+- 📚 Building my skills in HR systems and business technology
+
+📫 Reach me through Cobgail Business Consult.
